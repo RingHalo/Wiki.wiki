@@ -1,1 +1,1 @@
-![saber](https://github.com/RingHalo/Wiki/blob/master/saber_by_tnounsy-d9m65xl.jpg)
+![saber](https://github.com/RingHalo/Wiki/blob/master/img/saber_by_tnounsy-d9m65xl.jpg)
